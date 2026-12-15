@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess the Number</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <main class="game-container">
+      <h1>Guess the Number</h1>
+
+      <p class="subtitle">I'm thinking of a number between 1 and 100!</p>
+
+      <div class="game-box">
+        <label for="guessInput">Enter your guess:</label>
+
+        <input
+          type="number"
+          id="guessInput"
+          placeholder="Enter a number..."
+          min="1"
+          max="100"
+        />
+
+        <button id="guessButton">Submit Guess</button>
+
+        <p id="message">Good luck!</p>
+
+        <p id="attempts">Attempts: 0</p>
+
+        <button id="restartButton" class="restart-button">Play Again ↻</button>
+      </div>
+    </main>
+  </body>
+</html>
