@@ -1,4 +1,4 @@
-# 🎯 Number Guessing Game
+# 🎯 Number Guessing Game by ME
 
 A fun little number guessing game built using JavaScript!
 
