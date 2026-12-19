@@ -1,6 +1,6 @@
 # 🎯 Number Guessing Game by ME
 
-A fun little number guessing game built using JavaScript!
+A fun little number guessing game built using JavaScript
 
 ## ✨ About the Project
 
